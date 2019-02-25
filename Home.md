@@ -1,6 +1,8 @@
 Welcome to the bids-on-flywheel wiki!
 
-0. Clone or download this repository to your machine.
+0a. Make sure you have the flywheel [CLI](https://flywheelio.zendesk.com/hc/en-us/articles/360008162214-Installing-the-Command-Line-Interface-CLI-) and [SDK](https://pypi.org/project/flywheel-sdk/) installed.
+
+0b. Clone or download this repository to your machine.
 
 1. Query for a project on Flywheel and download a `.csv` of the result, as in [this notebook](https://github.com/PennBBL/bids-on-flywheel/blob/master/Querying_BIDS_Validity.ipynb). tl;dr navigate to [this script](https://github.com/PennBBL/bids-on-flywheel/blob/master/scripts/query_bids_validity.py) and run it like so:
 ```
