@@ -31,7 +31,7 @@ query-bids -proj <the project to search for> -out <path/to/your/desired/output.c
 ```
 group-query -input <path/to/your/query.csv> -output <path/to/your/desired/grouped/output.csv> -grps <column1 column2 column3 ...>
 ```
-You can see the grouping process demonstrated in Python [here](https://github.com/PennBBL/bids-on-flywheel/blob/master/notebooks/Grouped Editing.ipynb)
+You can see the grouping process demonstrated in Python [here](https://github.com/PennBBL/bids-on-flywheel/blob/master/notebooks/Grouped%20Editing.ipynb)
 
 3. Edit the values in the cells in Excel or otherwise to make them BIDS-valid. Remember to save the output back out to a `.csv` and not `.xlsx`
 
