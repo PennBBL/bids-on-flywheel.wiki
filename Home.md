@@ -29,7 +29,7 @@ query-bids -proj <the project to search for> -out <path/to/your/desired/output.c
 ```
 2. If necessary, group your query by any number of columns; this will effectively map your changes to multiple rows of changes if need be:
 ```
-group-query -input <path/to/your/query.csv> -output <path/to/your/desired/grouped/output.csv> -grps <column1 column2 column3 ...>
+group-query -input <path/to/your/query.csv> -output <path/to/your/desired/grouped/output.csv> -groups <column1 column2 column3 ...>
 ```
 You can see the grouping process demonstrated in Python [here](https://github.com/PennBBL/bids-on-flywheel/blob/master/notebooks/Grouped%20Editing.ipynb)
 
