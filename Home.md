@@ -11,7 +11,7 @@ The major tasks that can be completed with this toolset are:
 
 ***
 
-0a. Make sure you have the flywheel [CLI](https://flywheelio.zendesk.com/hc/en-us/articles/360008162214-Installing-the-Command-Line-Interface-CLI-) and [SDK](https://pypi.org/project/flywheel-sdk/) installed. Note that this is `flywheel-sdk` and NOT `flywheel`.
+0a. Make sure you have the flywheel [CLI](https://flywheelio.zendesk.com/hc/en-us/articles/360008162214-Installing-the-Command-Line-Interface-CLI-) and [SDK](https://flywheel-io.github.io/core/branches/master/python/getting_started.html) installed. Note that this is `flywheel-sdk` and NOT `flywheel`.
 
 0b. Download the package from pip
 ```
